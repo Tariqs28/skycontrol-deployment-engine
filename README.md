@@ -2,7 +2,7 @@
 
 **Parse Terraform, see the cost, approve, then deploy to AWS, Azure or GCP, with live logs.**
 
-![Tests](https://github.com/YOUR-USERNAME/skycontrol-deployment-engine/actions/workflows/tests.yml/badge.svg)
+![Tests](https://github.com/Tariqs28/skycontrol-deployment-engine/actions/workflows/tests.yml/badge.svg)
 
 Course project · Cloud Computing · Frankfurt University of Applied Sciences · Winter semester 2025/26
 Team: Joseph Antony · Noel George · Ramya Sai Murali · Amit Ephraim Sadhu · **Mohd Tariq Khan**
