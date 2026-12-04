@@ -181,8 +181,4 @@ docker-compose.yml              API + PostgreSQL
 - Drift detection: scheduled `terraform plan` against deployed infrastructure
 - React deployment dashboard (resource visualizer, cost panel, live log view)
 
-## My contribution
 
-<!-- Replace with what you did in the original team project, plus: -->
-<!-- "Re-implemented the module in 2026 from the team's architecture plan, with tests, Docker and CI." -->
-_To be completed._
