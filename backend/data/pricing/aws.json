@@ -1,0 +1,28 @@
+{
+  "provider": "aws",
+  "currency": "USD",
+  "note": "Illustrative sample prices for demonstration only. Not live pricing; real prices vary by region, tier and usage.",
+  "sized": {
+    "aws_instance": {"attribute": "instance_type", "default": 30.0, "prices": {"t2.micro": 8.5, "t3.micro": 7.6, "t3.small": 15.2, "t3.medium": 30.4, "m5.large": 70.1}},
+    "aws_db_instance": {"attribute": "instance_class", "default": 50.0, "prices": {"db.t3.micro": 12.4, "db.t3.small": 24.8, "db.t3.medium": 49.6}},
+    "aws_eks_cluster": {"attribute": "version", "default": 73.0, "prices": {}}
+  },
+  "flat": {
+    "aws_vpc": 0.0,
+    "aws_subnet": 0.0,
+    "aws_internet_gateway": 0.0,
+    "aws_route_table": 0.0,
+    "aws_route_table_association": 0.0,
+    "aws_security_group": 0.0,
+    "aws_iam_role": 0.0,
+    "aws_iam_policy": 0.0,
+    "aws_eip": 3.65,
+    "aws_nat_gateway": 32.9,
+    "aws_lb": 16.4,
+    "aws_s3_bucket": 2.3,
+    "aws_ebs_volume": 4.0,
+    "aws_lambda_function": 0.2,
+    "aws_dynamodb_table": 1.25,
+    "aws_cloudwatch_log_group": 0.5
+  }
+}

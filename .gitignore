@@ -1,0 +1,27 @@
+# Secrets: never commit
+.env
+*.pem
+*.pfx
+*.key
+*service-account*.json
+*credentials*.json
+
+# Terraform state and working files
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+tfplan
+crash.log
+
+# Runtime data
+backend/workspaces/
+backend/*.db
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.DS_Store

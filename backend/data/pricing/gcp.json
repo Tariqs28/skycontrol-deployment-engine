@@ -1,0 +1,21 @@
+{
+  "provider": "gcp",
+  "currency": "USD",
+  "note": "Illustrative sample prices for demonstration only. Not live pricing; real prices vary by region, tier and usage.",
+  "sized": {
+    "google_compute_instance": {"attribute": "machine_type", "default": 25.0, "prices": {"e2-micro": 6.1, "e2-small": 12.2, "e2-medium": 24.5, "n2-standard-2": 70.9}},
+    "google_sql_database_instance": {"attribute": "tier", "default": 30.0, "prices": {"db-f1-micro": 7.7, "db-g1-small": 25.6}}
+  },
+  "flat": {
+    "google_compute_network": 0.0,
+    "google_compute_subnetwork": 0.0,
+    "google_compute_firewall": 0.0,
+    "google_project_service": 0.0,
+    "google_service_account": 0.0,
+    "google_compute_address": 7.3,
+    "google_storage_bucket": 2.0,
+    "google_compute_disk": 4.0,
+    "google_cloud_run_service": 0.5,
+    "google_container_cluster": 73.0
+  }
+}

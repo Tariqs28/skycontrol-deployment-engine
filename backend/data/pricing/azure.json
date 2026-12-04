@@ -1,0 +1,28 @@
+{
+  "provider": "azure",
+  "currency": "USD",
+  "note": "Illustrative sample prices for demonstration only. Not live pricing; real prices vary by region, tier and usage.",
+  "sized": {
+    "azurerm_linux_virtual_machine": {"attribute": "size", "default": 35.0, "prices": {"Standard_B1s": 7.6, "Standard_B2s": 30.4, "Standard_B2ats_v2": 6.9, "Standard_B2s_v2": 33.6, "Standard_D2s_v5": 70.1}},
+    "azurerm_windows_virtual_machine": {"attribute": "size", "default": 60.0, "prices": {"Standard_B2s": 33.6, "Standard_D2s_v5": 138.7}},
+    "azurerm_kubernetes_cluster": {"attribute": "sku_tier", "default": 73.0, "prices": {"Free": 0.0, "Standard": 73.0}}
+  },
+  "flat": {
+    "azurerm_resource_group": 0.0,
+    "azurerm_virtual_network": 0.0,
+    "azurerm_subnet": 0.0,
+    "azurerm_network_security_group": 0.0,
+    "azurerm_network_interface": 0.0,
+    "azurerm_network_interface_security_group_association": 0.0,
+    "azurerm_public_ip": 3.65,
+    "azurerm_storage_account": 2.1,
+    "azurerm_managed_disk": 2.4,
+    "azurerm_lb": 18.3,
+    "azurerm_key_vault": 1.0,
+    "azurerm_postgresql_flexible_server": 12.4,
+    "azurerm_mssql_database": 15.0,
+    "azurerm_service_plan": 13.1,
+    "azurerm_linux_web_app": 0.0
+  },
+  "os_disk_per_gb": 0.05
+}
